@@ -9,13 +9,13 @@ Update `VERSION` in `Info.lua` for each release. Use the same three-part version
 From the repository root, create the package from the release commit:
 
 ```bash
-git archive --format=zip --prefix=phototagai.lrplugin/ --output=../phototagai.lrplugin.zip HEAD
+git archive --format=zip --prefix=phototagai.lrplugin/ --output=phototagai.lrplugin.zip HEAD
 ```
 
 The ZIP must contain one top-level `phototagai.lrplugin/` directory with the plug-in files. Do not include local settings, catalogs, previews, test photos, credentials, or other private data. Inspect the archive before uploading it:
 
 ```bash
-unzip -l ../phototagai.lrplugin.zip
+unzip -l phototagai.lrplugin.zip
 ```
 
 ## Publish and verify
