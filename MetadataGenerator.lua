@@ -65,6 +65,9 @@ local function isBatchTerminalApiError(message)
     return string.find(normalized, "not enough upload credits", 1, true) == 1
         or string.find(normalized, "invalid api token", 1, true) == 1
         or string.find(normalized, "no api token provided", 1, true) == 1
+        -- Sent while uploads are paused for maintenance. Every later photo in the
+        -- batch would be refused the same way, so the batch stops here.
+        or string.find(normalized, "uploads are paused", 1, true) == 1
 end
 
 local function createAndAddKeyword(photo, keywordName)
