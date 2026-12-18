@@ -59,4 +59,4 @@ Plug-in Manager settings:
 
 ## Releases
 
-An installable version is published as a GitHub release with a packaged plug-in. See [RELEASING.md](RELEASING.md) for the package format and verification steps.
+Each installable version is published as a GitHub release with the packaged plug-in, `phototagai.lrplugin.zip`. Download the latest release from the PhotoTag.ai plug-in page or this repository's Releases page.
